@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Healthy Meal Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="2515183.png">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>AI Healthy Meal Generator</h1>
+</header>
+<section class="container">
+    <form id="input">
+        <label>
+            Portion Size:
+            <input class="portion" type="number" placeholder="2" required>
+            portion
+        </label>
+        <br>
+        <br>
+        <label>
+            Preferred flavor:
+            <input class="flavor" type="text" placeholder="spicy, sweet, savory" required>
+        </label>
+        <br>
+        <br>
+        <label>
+            Budget:
+            <input class="budget" type="number" placeholder="100" required>
+            DKK.
+        </label>
+        <br>
+        <br>
+        <label>
+            Calorie goal:
+            <input class="calorie-goal" type="number" placeholder="400" required>
+            kcal
+        </label>
+        <br>
+        <br>
+        <br>
+        <p>• • • • • • • • • • • • • • • • • • • •</p>
+        <br>
+        <br>
+        <label>
+            OpenAI api-Key:
+            <input class="apiKey" type="text" required>
+        </label>
+    </form>
+
+    <button>Generator Meal</button>
+</section>
+
+<section class="container">
+    <div id="resultTitel">Result:</div>
+    <div id="OutputDiv"></div>
+</section>
+
+
+<script src="main.js"></script>
+</body>
+</html>

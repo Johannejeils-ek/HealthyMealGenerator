@@ -1,0 +1,63 @@
+* {
+    font-family: "Kantumruy Pro", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #f0f4f8;
+    overflow-y: auto; /* gøre siden scrollbar */
+}
+
+h1 {
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #98fb98, #d1fdd1);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.container form {
+    text-align: center;
+}
+
+button {
+    background-color: #f0f4f8;
+    border-radius: 5px;
+    margin-top: 2rem;
+    font-size: 1rem;
+    text-align: center;
+}
+
+#OutputDiv {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    max-width: 600px;
+    white-space: pre-line; /* bevarer AI's linjeskift */
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.05);
+    opacity: 1; /* Animation */
+    transform: translateY(10px); /* Animation */
+    transition: 0.4s ease;
+}
+
+#OutputDiv.visible {
+    opacity: 1; /* Animation */
+    transform: translateY(0); /* Animation */
+}
